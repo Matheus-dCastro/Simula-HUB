@@ -1,0 +1,23 @@
+# Ambientes virtuais
+.venv/
+env/
+venv/
+ENV/
+
+# Python e Jupyter cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Arquivos temporários e de SO
+.DS_Store
+Thumbs.db
+
+# Dados, pesos e datasets baixados para as aulas
+*.dcm
+*.pth
+*.pt
+*.zip
+Images/
+busbra_birads/
